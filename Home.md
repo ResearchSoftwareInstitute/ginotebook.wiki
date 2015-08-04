@@ -10,6 +10,7 @@ It only takes ~30 seconds once you know how (takes longer the first time).  Here
 Go to: 
 https://github.com/ResearchSoftwareInstitute/ginotebook/issues
 
+
 2.
 
 Select "Assignee" and then select your GitHub user name as shown:
