@@ -41,7 +41,7 @@ Edit the two-digit number immediately preceding the "percent complete" text. It 
 
 6.
 
-Select the Update Comment button to save this value
+Select the _Update Comment_ button to save this value
 
 ![](http://i.imgur.com/XSCF9fW.png)
 
