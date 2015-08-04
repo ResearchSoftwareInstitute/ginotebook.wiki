@@ -26,7 +26,7 @@ Select an issue assigned to you as shown:
 
 4.
 
-Select the pencil icon to edit the "percent complete" value
+Select the pencil icon to edit the "percent complete" value as shown:
 
 ![](http://i.imgur.com/ucOeLDY.png)
 
