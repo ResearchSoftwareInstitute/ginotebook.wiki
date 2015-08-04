@@ -31,7 +31,7 @@ Select the pencil icon to edit the "percent complete" value
 
 5.
 
-Edit the two-digit number immediately preceding the "percent complete" text. It is important to leave everything else exactly formatted as * nn percent complete, otherwise the software that mines this value from the GitHub page will not work.
+Edit the two-digit number immediately preceding the "percent complete" text. It is important to leave everything else exactly formatted as _* nn percent complete_, otherwise the software that mines this value from the GitHub page will not work.
  
 ![](http://i.imgur.com/ZrU1bZQ.png)
 
