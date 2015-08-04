@@ -57,7 +57,7 @@ Note that this same link is included in the first comment area of the GitHub iss
 ![](http://i.imgur.com/jarCJlx.png)
 
 
-Make sure to do the above steps for all the GitHub issues assigned to you, and to update the percent complete value each time you make some progress worth noting.
+**Make sure to do the above steps for all the GitHub issues assigned to you, and to update the percent complete value each time you make some progress worth noting.**
 
 
 
