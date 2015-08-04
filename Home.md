@@ -10,7 +10,9 @@ It only takes ~30 seconds once you know how (takes longer the first time).  Here
 Go to: 
 https://github.com/ResearchSoftwareInstitute/ginotebook/issues
 
-Then login to GitHub.
+Then login to GitHub if you're not already as shown:
+
+![](http://i.imgur.com/z49vVvC.png)
 
 2.
 
