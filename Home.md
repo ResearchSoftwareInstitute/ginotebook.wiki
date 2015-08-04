@@ -3,7 +3,7 @@
 ## 
 If you are a researcher or developer working on software for the GI Venture allhands meeting on Sept 9-11, 2015 at SESYNC, you need to update your progress on GitHub very regularly prior to the August 26, 2015 Code Freeze. 
 
-It only takes 30 seconds once you know how (takes longer the first time).  Here's how:
+It only takes ~30 seconds once you know how (takes longer the first time).  Here's how:
 
 1.
 
