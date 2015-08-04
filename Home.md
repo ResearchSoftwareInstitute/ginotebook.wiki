@@ -48,7 +48,7 @@ Select the _Update Comment_ button to save this value
 
 7.
 
-In 5-10 minutes, this update should automatically show up here:
+In 5-10 minutes, this update should automatically show up here so the GI Venture PIs can quickly and daily monitor the software development progress prior to the Code Freeze on Aug 26, 2015:
 
 [CLICK HERE FOR THE GI VENTURE %COMPLETE DASHBOARD VIEW OF ALL TASKS](http://distribution.hydroshare.org/rayi/giventure/) 
 
